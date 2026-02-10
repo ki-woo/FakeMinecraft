@@ -1,0 +1,10 @@
+1 grass
+2 dirt
+3 stone
+4 bedrock
+5 bricks
+6 cobblestone
+7 plank
+8 sand
+9 ore
+0 water
